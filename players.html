@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="https://pyscript.net/latest/pyscript.css">
+<script type="module" src="https://pyscript.net/releases/2024.3.1/core.js"></script>
+<title>Look away...</title>
+<style>
+
+
+body{
+    font-family: Times, sans-serif;
+    background-color: #E65042;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100%;
+    margin-top: 100px;
+}
+
+form{
+    background: #fef3e1;
+    border-color: #E65042;
+    padding: 25px;
+    margin: 15px;
+    border-radius:15px;
+    width:500px;
+    height: 200px;
+    border: solid 1px black;
+    align-self: center;
+
+}
+
+section{
+    background: #fef3e1;
+    border-color: #E65042;
+    padding: 25px;
+    margin: 15px;
+    border-radius:15px;
+    width:500px;
+    height: 900px;
+    border: solid 1px black;
+    align-self: center;
+
+}
+
+.container{
+    display:flex;
+    flex-direction:column;
+    border-color:b77221;
+    height: 100%;
+}
+
+button{
+    margin-top:15px;
+    width:100%;
+    padding:10px;
+    border: 1px solid #E65042;
+    border-radius:10px;
+    color:#E65042;
+  
+}
+#result{
+    margin-top:10px;
+    font-weight:bold;
+    text-align:center;
+}
+
+.navbar-custom{
+background: #b77221;
+padding:8px 15px;
+position:fixed;
+top:0;
+width:100%;
+z-index:1000;
+}
+
+.navbar-custom .navbar-brand{
+color:white;
+font-weight:bold;
+font-size:18px;
+}
+
+.navbar-custom .nav-link{
+color:white;
+margin-left:15px;
+font-size:15px;
+}
+
+.navbar-custom .nav-link:hover{
+color:#ffe4b5;
+}
+
+li{
+margin:4px 0;
+}
+
+</style>
+
+</head>
+
+<body> 
+<body>
+    <nav class="navbar navbar-expand-lg navbar-custom">
+<div class="container-fluid">
+
+<a class="navbar-brand" href="#">
+Intrams SY 2025-2026
+</a>
+
+<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+<span class="navbar-toggler-icon"></span>
+</button>
+
+<div class="collapse navbar-collapse" id="navbarNav">
+
+<ul class="navbar-nav ms-auto">
+
+<li class="nav-item">
+<a class="nav-link" href="register.html">Register today!</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="index.html">Make an account</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="players.html">Check your players</a>
+</li>
+
+</ul>
+
+</div>
+</div>
+</nav>
+
+<div class="container">
+
+<form>
+
+<label>
+<h1>Grade level & section:</h1>
+
+<select id="gradeSection">
+
+<option value="Yellow">Grade 7 - Ruby</option>
+<option value="Green">Grade 7 - Emerald</option>
+<option value="Blue">Grade 8 - Ruby</option>
+<option value="Red">Grade 8 - Emerald</option>
+<option value="Blue">Grade 9 - Ruby</option>
+<option value="Red">Grade 9 - Emerald</option>
+<option value="Yellow">Grade 10 - Ruby</option>
+<option value="Green">Grade 10 - Emerald</option>
+
+</select>
+
+</label>
+
+<button type="button" py-click="show_players">Show Players</button>
+
+<div id="result" style="margin-top: 10px; font-weight: bold; text-align: center;"></div>
+
+</form>
+
+<section>
+
+<h2>Official Player List</h2>
+
+<ol id="players"></ol>
+
+<p><b>Total Players:</b> <span id="count"></span></p>
+
+</section>
+
+</div>
+
+<script type="py" src="players.py"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
